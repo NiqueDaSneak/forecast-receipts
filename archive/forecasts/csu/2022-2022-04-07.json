@@ -1,0 +1,88 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2022-04.pdf",
+  "archived_copy_sha256": "154bbb722f52a00c821151f2095dddaf7a3378783e91e428b7c02a57e5d3d063",
+  "as_issued": {
+    "ace": 160,
+    "ace_w60w": null,
+    "h": 9,
+    "hd": 35,
+    "mh": 4,
+    "mhd": 9,
+    "ns": 19,
+    "nsd": 90,
+    "ntc": 170
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "A",
+  "human_verified_by": null,
+  "issue_date": "2022-04-07",
+  "issue_date_printed": "7 April 2022",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2022-04-07T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": null,
+  "listing_date": "2022-04-07",
+  "listing_date_text": "7 April, 2022",
+  "method_change_flags": [
+    "CSU-2019-SD"
+  ],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "april",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2022-04.pdf",
+    "archived_copy_sha256": "154bbb722f52a00c821151f2095dddaf7a3378783e91e428b7c02a57e5d3d063",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:47Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2020s/2022-04.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+    "verified_by": "chief-scientist-bot (automated)",
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:47Z",
+  "schema_version": "1.0.0",
+  "season": 2022,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2020s/2022-04.pdf",
+  "targets": {
+    "ace": {
+      "point": 160,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 9
+    },
+    "mh": {
+      "point": 4
+    },
+    "ns": {
+      "point": 19
+    },
+    "ntc": {
+      "point": 170
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). verified_by set from Chief Scientist spot-check proposal (2026-12-06), labelled automated (v0.2.3 A-5).",
+  "verified_by": "chief-scientist-bot (automated)",
+  "wayback_url": null
+}

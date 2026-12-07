@@ -1,0 +1,88 @@
+{
+  "ace_issued": false,
+  "archived_copy_path": "data/raw/noaa/2001-May-hurricane.html",
+  "archived_copy_sha256": "5b3aeac2627f4309a1d84cdea9516cff113ced2efe840120b59ca685ed7cce71",
+  "as_issued": {
+    "ace_range_pct_of_median": null,
+    "category_probs_pct": {
+      "above": 25,
+      "below": 25
+    },
+    "h_range": null,
+    "mh_range": null,
+    "ns_range": null,
+    "range_coverage": null,
+    "range_coverage_text": null
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2001-05-21",
+  "issue_date_printed": "21 May 2001",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2001-05-21T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": "not stated in the outlook page",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2001-May-hurricane.html",
+    "archived_copy_sha256": "5b3aeac2627f4309a1d84cdea9516cff113ced2efe840120b59ca685ed7cce71",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:18:19Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2001/May/hurricane.html",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. This outlook gives no ACE range or likely ranges of storm counts (qualitative / historical-record language only); nothing was extracted. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:19Z",
+  "schema_version": "1.0.0",
+  "season": 2001,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2001/May/hurricane.html",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": null,
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": null
+    },
+    "mh": {
+      "point": null,
+      "range": null
+    },
+    "ns": {
+      "point": null,
+      "range": null
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. This outlook gives no ACE range or likely ranges of storm counts (qualitative / historical-record language only); nothing was extracted. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability.",
+  "verified_by": null,
+  "wayback_url": null
+}

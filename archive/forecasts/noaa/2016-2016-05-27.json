@@ -1,0 +1,114 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/noaa/2016-May-index.shtml",
+  "archived_copy_sha256": "ab4d7f94b961d8cded224bab9ca998cdd9b142b3a65b3c2aa6f8bcb57fbcab48",
+  "as_issued": {
+    "ace_range_pct_of_median": [
+      65.0,
+      140.0
+    ],
+    "category_probs_pct": {
+      "above": 30,
+      "below": 25,
+      "near": 45
+    },
+    "h_range": [
+      4,
+      8
+    ],
+    "mh_range": [
+      1,
+      4
+    ],
+    "ns_range": [
+      10,
+      16
+    ],
+    "range_coverage": 0.7,
+    "range_coverage_text": "stated 70% probability for each range"
+  },
+  "coverage": 0.7,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2016-05-27",
+  "issue_date_printed": "27 May 2016",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2016-05-27T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": "1981-2010",
+  "noaa_median_ref_source": "not stated in the outlook page",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2016-May-index.shtml",
+    "archived_copy_sha256": "ab4d7f94b961d8cded224bab9ca998cdd9b142b3a65b3c2aa6f8bcb57fbcab48",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:18:34Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2016/May/index.shtml",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:34Z",
+  "schema_version": "1.0.0",
+  "season": 2016,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2016/May/index.shtml",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": {
+        "coverage": 0.7,
+        "hi": 140.0,
+        "lo": 65.0
+      },
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": {
+        "hi": 8,
+        "lo": 4
+      }
+    },
+    "mh": {
+      "point": null,
+      "range": {
+        "hi": 4,
+        "lo": 1
+      }
+    },
+    "ns": {
+      "point": null,
+      "range": {
+        "hi": 16,
+        "lo": 10
+      }
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges.",
+  "verified_by": null,
+  "wayback_url": null
+}

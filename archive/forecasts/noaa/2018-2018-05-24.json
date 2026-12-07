@@ -1,0 +1,114 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/noaa/2018-May-hurricane.shtml",
+  "archived_copy_sha256": "9662bfc6079fa1ecf180b8a5fa122ad619b292441d2345ddeb6a3cf73d08156e",
+  "as_issued": {
+    "ace_range_pct_of_median": [
+      65.0,
+      145.0
+    ],
+    "category_probs_pct": {
+      "above": 35,
+      "below": 25,
+      "near": 40
+    },
+    "h_range": [
+      5,
+      9
+    ],
+    "mh_range": [
+      1,
+      4
+    ],
+    "ns_range": [
+      10,
+      16
+    ],
+    "range_coverage": 0.7,
+    "range_coverage_text": "stated 70% probability for each range"
+  },
+  "coverage": 0.7,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2018-05-24",
+  "issue_date_printed": "24 May 2018",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2018-05-24T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": "1981-2010",
+  "noaa_median_ref_source": "not stated in the outlook page",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2018-May-hurricane.shtml",
+    "archived_copy_sha256": "9662bfc6079fa1ecf180b8a5fa122ad619b292441d2345ddeb6a3cf73d08156e",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:18:36Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2018/May/hurricane.shtml",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. category_probs transcribed by hand from the summary sentence: 'near-normal season is most likely (40% chance), followed by a 35% chance of an above-normal season and a 25% chance of a below-normal season.'.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:36Z",
+  "schema_version": "1.0.0",
+  "season": 2018,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2018/May/hurricane.shtml",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": {
+        "coverage": 0.7,
+        "hi": 145.0,
+        "lo": 65.0
+      },
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": {
+        "hi": 9,
+        "lo": 5
+      }
+    },
+    "mh": {
+      "point": null,
+      "range": {
+        "hi": 4,
+        "lo": 1
+      }
+    },
+    "ns": {
+      "point": null,
+      "range": {
+        "hi": 16,
+        "lo": 10
+      }
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. category_probs transcribed by hand from the summary sentence: 'near-normal season is most likely (40% chance), followed by a 35% chance of an above-normal season and a 25% chance of a below-normal season.'.",
+  "verified_by": null,
+  "wayback_url": null
+}

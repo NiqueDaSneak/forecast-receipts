@@ -1,0 +1,113 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/noaa/2007-May-hurricane.shtml",
+  "archived_copy_sha256": "bffcd6914cee61757fc60350b9636f890d43830e02c3cf0cd25bb24f855f73f9",
+  "as_issued": {
+    "ace_range_pct_of_median": [
+      125.0,
+      210.0
+    ],
+    "category_probs_pct": {
+      "above": 75,
+      "below": 5,
+      "near": 20
+    },
+    "h_range": [
+      7,
+      10
+    ],
+    "mh_range": [
+      3,
+      5
+    ],
+    "ns_range": [
+      13,
+      17
+    ],
+    "range_coverage": null,
+    "range_coverage_text": null
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2007-05-22",
+  "issue_date_printed": "22 May 2007",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2007-05-22T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": 87.5,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": "stated in the outlook page ('Median value is ...')",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2007-May-hurricane.shtml",
+    "archived_copy_sha256": "bffcd6914cee61757fc60350b9636f890d43830e02c3cf0cd25bb24f855f73f9",
+    "human_verified_by": null,
+    "noaa_median_ref": 87.5,
+    "retrieved_at_utc": "2026-12-06T22:18:26Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2007/May/hurricane.shtml",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:26Z",
+  "schema_version": "1.0.0",
+  "season": 2007,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2007/May/hurricane.shtml",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": {
+        "hi": 210.0,
+        "lo": 125.0
+      },
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": {
+        "hi": 10,
+        "lo": 7
+      }
+    },
+    "mh": {
+      "point": null,
+      "range": {
+        "hi": 5,
+        "lo": 3
+      }
+    },
+    "ns": {
+      "point": null,
+      "range": {
+        "hi": 17,
+        "lo": 13
+      }
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability.",
+  "verified_by": null,
+  "wayback_url": null
+}

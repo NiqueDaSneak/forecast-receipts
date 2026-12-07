@@ -1,0 +1,88 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2009-04.pdf",
+  "archived_copy_sha256": "80d482757a11a66e974336faa41a702dd044e4f375bce058f8c254f1b86d51a3",
+  "as_issued": {
+    "ace": 100,
+    "ace_w60w": null,
+    "h": 6,
+    "hd": 25,
+    "mh": 2,
+    "mhd": 5,
+    "ns": 12,
+    "nsd": 55,
+    "ntc": 105
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [
+    "listing_vs_pdf"
+  ],
+  "date_mismatch": true,
+  "date_mismatch_reason": "listing_date differs from the PDF-printed issue_date; PDF date is authoritative.",
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "A",
+  "human_verified_by": null,
+  "issue_date": "2009-04-09",
+  "issue_date_printed": "9 April 2009",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2009-04-09T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": null,
+  "listing_date": "2009-04-07",
+  "listing_date_text": "7 April, 2009",
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "april",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2009-04.pdf",
+    "archived_copy_sha256": "80d482757a11a66e974336faa41a702dd044e4f375bce058f8c254f1b86d51a3",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:02Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2000s/2009-04.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). NOTE: CSU archive listing shows the date as '7 April, 2009'; the PDF itself prints 2009-04-09 (PDF date used).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:02Z",
+  "schema_version": "1.0.0",
+  "season": 2009,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2000s/2009-04.pdf",
+  "targets": {
+    "ace": {
+      "point": 100,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 6
+    },
+    "mh": {
+      "point": 2
+    },
+    "ns": {
+      "point": 12
+    },
+    "ntc": {
+      "point": 105
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). NOTE: CSU archive listing shows the date as '7 April, 2009'; the PDF itself prints 2009-04-09 (PDF date used).",
+  "verified_by": null,
+  "wayback_url": null
+}

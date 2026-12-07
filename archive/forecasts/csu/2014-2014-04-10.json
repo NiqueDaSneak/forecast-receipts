@@ -1,0 +1,86 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2014-04.pdf",
+  "archived_copy_sha256": "b5bb74f2047a42e571b29604af10b7abe29c9a11e8c9bd1aa7838c26eb1673a3",
+  "as_issued": {
+    "ace": 55,
+    "ace_w60w": null,
+    "h": 3,
+    "hd": 12,
+    "mh": 1,
+    "mhd": 2,
+    "ns": 9,
+    "nsd": 35,
+    "ntc": 60
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "A",
+  "human_verified_by": null,
+  "issue_date": "2014-04-10",
+  "issue_date_printed": "10 April 2014",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2014-04-10T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": null,
+  "listing_date": "2014-04-10",
+  "listing_date_text": "10 April, 2014",
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "april",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2014-04.pdf",
+    "archived_copy_sha256": "b5bb74f2047a42e571b29604af10b7abe29c9a11e8c9bd1aa7838c26eb1673a3",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:19Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2014-04.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:19Z",
+  "schema_version": "1.0.0",
+  "season": 2014,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2014-04.pdf",
+  "targets": {
+    "ace": {
+      "point": 55,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 3
+    },
+    "mh": {
+      "point": 1
+    },
+    "ns": {
+      "point": 9
+    },
+    "ntc": {
+      "point": 60
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+  "verified_by": null,
+  "wayback_url": null
+}

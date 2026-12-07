@@ -1,0 +1,108 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2021-06.pdf",
+  "archived_copy_sha256": "4fd89902b0c92519df08379b811c024c3457bb81a18428f78367d3dc2765ec5b",
+  "as_issued": {
+    "ace": 149,
+    "ace_w60w": null,
+    "h": 8,
+    "hd": 35,
+    "mh": 4,
+    "mhd": 9,
+    "ns": 17,
+    "nsd": 78.25,
+    "ntc": 158
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2021-06-03",
+  "issue_date_printed": "3 June 2021",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2021-06-03T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": "2021-04-08",
+  "listing_date": "2021-06-03",
+  "listing_date_text": "3 June, 2021",
+  "method_change_flags": [
+    "CSU-2019-SD"
+  ],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": {
+    "ace": 1,
+    "ace_w60w": null,
+    "h": 0,
+    "hd": 0,
+    "mh": 0,
+    "mhd": 0,
+    "ns": 1,
+    "nsd": 1.75,
+    "ntc": 2
+  },
+  "product": "june",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2021-06.pdf",
+    "archived_copy_sha256": "4fd89902b0c92519df08379b811c024c3457bb81a18428f78367d3dc2765ec5b",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:45Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2020s/2021-06.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). Table has extra columns: observed activity to date (pre-season storms) and total seasonal forecast including them; as_issued = forecast for the remainder, total_including_preseason = printed total.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:45Z",
+  "schema_version": "1.0.0",
+  "season": 2021,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2020s/2021-06.pdf",
+  "targets": {
+    "ace": {
+      "point": 150,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 8
+    },
+    "mh": {
+      "point": 4
+    },
+    "ns": {
+      "point": 18
+    },
+    "ntc": {
+      "point": 160
+    }
+  },
+  "total_including_preseason": {
+    "ace": 150,
+    "ace_w60w": null,
+    "h": 8,
+    "hd": 35,
+    "mh": 4,
+    "mhd": 9,
+    "ns": 18,
+    "nsd": 80,
+    "ntc": 160
+  },
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). Table has extra columns: observed activity to date (pre-season storms) and total seasonal forecast including them; as_issued = forecast for the remainder, total_including_preseason = printed total.",
+  "verified_by": null,
+  "wayback_url": null
+}

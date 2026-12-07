@@ -1,0 +1,86 @@
+{
+  "ace_issued": false,
+  "archived_copy_path": "data/raw/csu/pdf/2006-06.pdf",
+  "archived_copy_sha256": "66337652ae15b6b1138b7e7b98e3bb8e060244207dd7b552acf5972e96b25563",
+  "as_issued": {
+    "ace": null,
+    "ace_w60w": null,
+    "h": 9,
+    "hd": 45,
+    "mh": 5,
+    "mhd": 13,
+    "ns": 17,
+    "nsd": 85,
+    "ntc": 195
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2006-05-31",
+  "issue_date_printed": "31 May 2006",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2006-05-31T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": "2006-04-04",
+  "listing_date": "2006-05-31",
+  "listing_date_text": "31 May, 2006",
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "june",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2006-06.pdf",
+    "archived_copy_sha256": "66337652ae15b6b1138b7e7b98e3bb8e060244207dd7b552acf5972e96b25563",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:13:54Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2000s/2006-06.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). ACE was not issued in this forecast (CSU reported NTC only).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:13:54Z",
+  "schema_version": "1.0.0",
+  "season": 2006,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2000s/2006-06.pdf",
+  "targets": {
+    "ace": {
+      "point": null,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 9
+    },
+    "mh": {
+      "point": 5
+    },
+    "ns": {
+      "point": 17
+    },
+    "ntc": {
+      "point": 195
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). ACE was not issued in this forecast (CSU reported NTC only).",
+  "verified_by": null,
+  "wayback_url": null
+}

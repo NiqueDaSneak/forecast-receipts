@@ -1,0 +1,114 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/noaa/2021-May-hurricane.shtml",
+  "archived_copy_sha256": "1be5e17d60be488926722cd6e24a76514553f425193beb8ec8862e02f5ba6e48",
+  "as_issued": {
+    "ace_range_pct_of_median": [
+      110.0,
+      190.0
+    ],
+    "category_probs_pct": {
+      "above": 60,
+      "below": 10,
+      "near": 30
+    },
+    "h_range": [
+      6,
+      10
+    ],
+    "mh_range": [
+      3,
+      5
+    ],
+    "ns_range": [
+      13,
+      20
+    ],
+    "range_coverage": 0.7,
+    "range_coverage_text": "stated 70% probability for each range"
+  },
+  "coverage": 0.7,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2021-05-20",
+  "issue_date_printed": "20 May 2021",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2021-05-20T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": 96.7,
+  "noaa_median_ref_period": "1951-2020",
+  "noaa_median_ref_source": "CPC Background page (https://www.cpc.ncep.noaa.gov/products/outlooks/Background.html, sha256 7d59e78c76f79f264c570f9e1d47e9dfb97c8ca727d13b802c1b3aaba032eeda, retrieved 2026-12-06): 1951-2020 ACE median is 96.7 x 10^4 kt^2",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2021-May-hurricane.shtml",
+    "archived_copy_sha256": "1be5e17d60be488926722cd6e24a76514553f425193beb8ec8862e02f5ba6e48",
+    "human_verified_by": null,
+    "noaa_median_ref": 96.7,
+    "retrieved_at_utc": "2026-12-06T22:18:38Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2021/May/hurricane.shtml",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:38Z",
+  "schema_version": "1.0.0",
+  "season": 2021,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2021/May/hurricane.shtml",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": {
+        "coverage": 0.7,
+        "hi": 190.0,
+        "lo": 110.0
+      },
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": {
+        "hi": 10,
+        "lo": 6
+      }
+    },
+    "mh": {
+      "point": null,
+      "range": {
+        "hi": 5,
+        "lo": 3
+      }
+    },
+    "ns": {
+      "point": null,
+      "range": {
+        "hi": 20,
+        "lo": 13
+      }
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges.",
+  "verified_by": null,
+  "wayback_url": null
+}

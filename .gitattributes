@@ -1,0 +1,2 @@
+# Hashes are of the exact committed bytes. Do not let git rewrite line endings.
+* -text

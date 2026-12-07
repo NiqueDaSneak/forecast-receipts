@@ -1,0 +1,123 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/noaa/2002-May-hurricane.html",
+  "archived_copy_sha256": "6ba4ce6b3621cbf3b3ba8df371976fa31e065b891891af5cb6f7934973a6befa",
+  "as_issued": {
+    "ace_range_pct_of_median": [
+      95.0,
+      135.0
+    ],
+    "category_probs_pct": {
+      "above": 35,
+      "below": 20,
+      "near": 45
+    },
+    "coverage_by_variable": {
+      "h": 0.85,
+      "mh": 0.7
+    },
+    "h_range": [
+      6,
+      8
+    ],
+    "mh_range": [
+      2,
+      3
+    ],
+    "ns_range": [
+      9,
+      13
+    ],
+    "range_coverage": null,
+    "range_coverage_text": null
+  },
+  "coverage": null,
+  "coverage_by_variable": {
+    "h": 0.85,
+    "mh": 0.7
+  },
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "noaa-cpc",
+    "kind": "external",
+    "name": "NOAA Climate Prediction Center / NHC / HRD May outlook"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2002-05-20",
+  "issue_date_printed": "20 May 2002",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2002-05-20T00:00:00Z",
+  "issuer": "noaa-cpc",
+  "june_april_date_iso": null,
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": "not stated in the outlook page",
+  "preseason_observed": null,
+  "product": "may_outlook",
+  "provenance": {
+    "archived_copy_path": "data/raw/noaa/2002-May-hurricane.html",
+    "archived_copy_sha256": "6ba4ce6b3621cbf3b3ba8df371976fa31e065b891891af5cb6f7934973a6befa",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:18:20Z",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2002/May/hurricane.html",
+    "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. 2002 ACE range hand-transcribed from: 'the total 2002 activity is expected to range between 95%-135% of the long-term median'. 2002 text states ACE as a 95%-135% range of the long-term median; the storm-count ranges are historical-record ranges, not stated forecasts. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability.",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:18:20Z",
+  "schema_version": "1.0.0",
+  "season": 2002,
+  "source_url": "https://www.cpc.ncep.noaa.gov/products/outlooks/hurricane2002/May/hurricane.html",
+  "targets": {
+    "ace": {
+      "point": null,
+      "range": {
+        "hi": 135.0,
+        "lo": 95.0
+      },
+      "units": "percent_of_median"
+    },
+    "h": {
+      "point": null,
+      "range": {
+        "coverage": 0.85,
+        "hi": 8,
+        "lo": 6
+      }
+    },
+    "mh": {
+      "point": null,
+      "range": {
+        "coverage": 0.7,
+        "hi": 3,
+        "lo": 2
+      }
+    },
+    "ns": {
+      "point": null,
+      "range": {
+        "hi": 13,
+        "lo": 9
+      }
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_noaa_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from HTML text by regex; ranges are the outlook's stated likely ranges. 2002 ACE range hand-transcribed from: 'the total 2002 activity is expected to range between 95%-135% of the long-term median'. 2002 text states ACE as a 95%-135% range of the long-term median; the storm-count ranges are historical-record ranges, not stated forecasts. No 70% coverage statement found: the range is the issuer's 'likely range' with no stated probability. Per-variable coverage from the 2002 outlook HTML: 85% of comparable seasons featured 6-8 hurricanes, 70% featured 2-3 major hurricanes; the ACE range 95%-135% of the median has no stated coverage (Tier 1 only) (v0.2.3).",
+  "verified_by": null,
+  "wayback_url": null
+}

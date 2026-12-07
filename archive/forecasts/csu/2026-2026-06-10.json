@@ -1,0 +1,92 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2026-06.pdf",
+  "archived_copy_sha256": "8f5aeb2d6f8b2a8d7223da2c42d96491bf3c40165345649dddacd1f9f6a8489a",
+  "as_issued": {
+    "ace": 70,
+    "ace_w60w": 35,
+    "h": 5,
+    "hd": 15,
+    "mh": 2,
+    "mhd": 4,
+    "ns": 11,
+    "nsd": 45,
+    "ntc": 80
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2026-06-10",
+  "issue_date_printed": "10 June 2026",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2026-06-10T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": "2026-04-09",
+  "listing_date": null,
+  "listing_date_text": null,
+  "method_change_flags": [
+    "CSU-2019-SD",
+    "CSU-2026-AI2ACE2"
+  ],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "june",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2026-06.pdf",
+    "archived_copy_sha256": "8f5aeb2d6f8b2a8d7223da2c42d96491bf3c40165345649dddacd1f9f6a8489a",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:15:06Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/2026-06.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:15:06Z",
+  "schema_version": "1.0.0",
+  "season": 2026,
+  "source_url": "https://tropical.colostate.edu/Forecast/2026-06.pdf",
+  "targets": {
+    "ace": {
+      "point": 70,
+      "units": "1e4 kt^2"
+    },
+    "ace_w60w": {
+      "point": 35
+    },
+    "h": {
+      "point": 5
+    },
+    "mh": {
+      "point": 2
+    },
+    "ns": {
+      "point": 11
+    },
+    "ntc": {
+      "point": 80
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+  "verified_by": null,
+  "wayback_url": null
+}

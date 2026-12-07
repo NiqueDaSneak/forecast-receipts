@@ -1,0 +1,86 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2010-06.pdf",
+  "archived_copy_sha256": "acb97389b41e9ca3f1caf83122680b9c51668b07e69d93ceb3f8f7e26719fa03",
+  "as_issued": {
+    "ace": 185,
+    "ace_w60w": null,
+    "h": 10,
+    "hd": 40,
+    "mh": 5,
+    "mhd": 13,
+    "ns": 18,
+    "nsd": 90,
+    "ntc": 195
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [],
+  "date_mismatch": false,
+  "date_mismatch_reason": null,
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "B",
+  "human_verified_by": null,
+  "issue_date": "2010-06-02",
+  "issue_date_printed": "2 June 2010",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2010-06-02T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": "2010-04-07",
+  "listing_date": "2010-06-02",
+  "listing_date_text": "2 June, 2010",
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "june",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2010-06.pdf",
+    "archived_copy_sha256": "acb97389b41e9ca3f1caf83122680b9c51668b07e69d93ceb3f8f7e26719fa03",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:07Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2010-06.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:07Z",
+  "schema_version": "1.0.0",
+  "season": 2010,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2010-06.pdf",
+  "targets": {
+    "ace": {
+      "point": 185,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 10
+    },
+    "mh": {
+      "point": 5
+    },
+    "ns": {
+      "point": 18
+    },
+    "ntc": {
+      "point": 195
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9).",
+  "verified_by": null,
+  "wayback_url": null
+}

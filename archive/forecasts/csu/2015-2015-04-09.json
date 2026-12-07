@@ -1,0 +1,88 @@
+{
+  "ace_issued": true,
+  "archived_copy_path": "data/raw/csu/pdf/2015-04.pdf",
+  "archived_copy_sha256": "b6b2879c945b9ea5c75f6d030e2d9986ecca60e34649dd6acfb63564f2cc5a88",
+  "as_issued": {
+    "ace": 40,
+    "ace_w60w": null,
+    "h": 3,
+    "hd": 10,
+    "mh": 1,
+    "mhd": 0.5,
+    "ns": 7,
+    "nsd": 30,
+    "ntc": 45
+  },
+  "coverage": null,
+  "coverage_hi": null,
+  "coverage_lo": null,
+  "date_flags": [
+    "listing_vs_pdf"
+  ],
+  "date_mismatch": true,
+  "date_mismatch_reason": "listing_date differs from the PDF-printed issue_date; PDF date is authoritative.",
+  "derived": false,
+  "derived_median": false,
+  "forecaster": {
+    "id": "csu",
+    "kind": "external",
+    "name": "Colorado State University Tropical Meteorology Project"
+  },
+  "group": "A",
+  "human_verified_by": null,
+  "issue_date": "2015-04-09",
+  "issue_date_printed": "9 April 2015",
+  "issue_time_precision": "day",
+  "issue_time_utc": "2015-04-09T00:00:00Z",
+  "issuer": "csu",
+  "june_april_date_iso": null,
+  "listing_date": "2015-04-04",
+  "listing_date_text": "4 April, 2015",
+  "method_change_flags": [],
+  "noaa_median_ref": null,
+  "noaa_median_ref_period": null,
+  "noaa_median_ref_source": null,
+  "preseason_observed": null,
+  "product": "april",
+  "provenance": {
+    "archived_copy_path": "data/raw/csu/pdf/2015-04.pdf",
+    "archived_copy_sha256": "b6b2879c945b9ea5c75f6d030e2d9986ecca60e34649dd6acfb63564f2cc5a88",
+    "human_verified_by": null,
+    "noaa_median_ref": null,
+    "retrieved_at_utc": "2026-12-06T22:14:22Z",
+    "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2015-04.pdf",
+    "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+    "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). NOTE: CSU archive listing shows the date as '4 April, 2015'; the PDF itself prints 2015-04-09 (PDF date used).",
+    "verified_by": null,
+    "wayback_url": null
+  },
+  "record_type": "forecast_archive",
+  "retrieved_at_utc": "2026-12-06T22:14:22Z",
+  "schema_version": "1.0.0",
+  "season": 2015,
+  "source_url": "https://tropical.colostate.edu/Forecast/Archived_Forecasts/2010s/2015-04.pdf",
+  "targets": {
+    "ace": {
+      "point": 40,
+      "units": "1e4 kt^2"
+    },
+    "h": {
+      "point": 3
+    },
+    "mh": {
+      "point": 1
+    },
+    "ns": {
+      "point": 7
+    },
+    "ntc": {
+      "point": 45
+    }
+  },
+  "total_including_preseason": null,
+  "track": "R",
+  "transcribed_by": "tools/build_csu_archive.py (automated text parse)",
+  "transcription_notes": "Parsed from PDF text layer (pypdf); table row values taken from the right-most column of this issue date. issue_date is the date printed in this PDF (v0.2.2 ruling 9). NOTE: CSU archive listing shows the date as '4 April, 2015'; the PDF itself prints 2015-04-09 (PDF date used).",
+  "verified_by": null,
+  "wayback_url": null
+}
